@@ -9,6 +9,8 @@ individually.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-04
+
 ### Added
 
 - Device endpoints accept the API key as `Authorization: ApiKey <key>` in addition to `X-API-Key`, so
